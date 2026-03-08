@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="./Assets/dagger.png">
+    <title>SANTA - Solo Leveling</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+        <!-- Navigation -->
+        <nav id="nav">
+            <div id="nav-left">
+                <a href="#hero"><img src="./Assets/dagger.png" alt="Solo leveling dagger icon"></a>
+                <h1>SANTA <span>REBORN</span></h1>
+            </div>
+            <div id="nav-center">
+                <a href="#characters">Characters</a>
+                <a href="#skills">Skills</a>
+                <a href="#god-fight">God Fight</a>
+                <a href="#shadows">Shadows</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#quest-stages">Quests</a>
+                <a href="#tracker">To-Do Tracker</a>
+            </div>
+            <div id="nav-right">
+                <div class="nav-badge">Rank: S</div>
+                <a class="nav-cta" href="#points">Points</a>
+            </div>
+            <h3 class="mobile-menu"><i class="ri-menu-fold-2-line"></i></h3>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="hero">
+            <div id="hero-card">
+                <div id="liquid-ether" aria-hidden="true"></div>
+                <div id="hero-overlay"></div>
+                <div id="hero-content">
+                    <p class="hero-kicker">Shadow Monarch Interface</p>
+                    <h1>Arise. Track. Conquer.</h1>
+                    <p class="hero-subtext">A Solo Leveling inspired dashboard to convert your daily actions into rank, rewards, and progression.</p>
+                    <div class="hero-actions">
+                        <a href="#tracker" class="action-btn hero-btn-primary">Start Tracker</a>
+                        <a href="#timeline" class="hero-btn-secondary">View Evolution Path</a>
+                    </div>
+                    <div id="hero-stats">
+                        <div class="hero-stat">
+                            <span>System</span>
+                            <strong>Online</strong>
+                        </div>
+                        <div class="hero-stat">
+                            <span>Rank Goal</span>
+                            <strong>S-Class</strong>
+                        </div>
+                        <div class="hero-stat">
+                            <span>Mode</span>
+                            <strong>Auto Leveling</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Characters Scroll -->
+        <section id="characters">
+            <div id="scroll">
+                <div class="scroll-inner">
+                    <div class="scroll-track">
+                        <img src="https://cdn.myanimelist.net/images/characters/8/531267.jpg" alt="Sung Jin Woo">
+                        <img src="https://staticg.sportskeeda.com/editor/2024/01/71fce-17046817861688-1920.jpg" alt="Cha Hae-In">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/06/Frost-Monarch.jpg" alt="Frost Monarch">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/2-Hwang-Dong-SU.jpg" alt="Hwang Dong-Su">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/3.-Go-Gun-Hee.jpg" alt="Go Gun-Hee">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/4.-Yoo-Jin-Ho.jpg" alt="Yoo Jin-Ho">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/5.-Akari-Shimizu.jpg" alt="Akari Shimizu">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/6-Ahn-Sang-Min1.jpg" alt="Ahn Sang-Min">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/06/Baran.jpg" alt="Baran">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/06/statue-of-god-2.jpg" alt="Statue of God">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/Atsushi-Kukammoto-768x768.jpg" alt="Atsushi Kumamoto">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/06/Beast-Monarch.jpg" alt="Beast Monarch">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/Kamish.jpg" alt="Kamish">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/Kargalgan.jpg" alt="Kargalgan">
+                    </div>
+                    <div class="scroll-track" aria-hidden="true">
+                        <!-- Duplicate for infinite scroll -->
+                        <img src="https://cdn.myanimelist.net/images/characters/8/531267.jpg" alt="">
+                        <img src="https://staticg.sportskeeda.com/editor/2024/01/71fce-17046817861688-1920.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/06/Frost-Monarch.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/2-Hwang-Dong-SU.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/3.-Go-Gun-Hee.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/4.-Yoo-Jin-Ho.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/5.-Akari-Shimizu.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/6-Ahn-Sang-Min1.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/06/Baran.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/06/statue-of-god-2.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/Atsushi-Kukammoto-768x768.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/06/Beast-Monarch.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/Kamish.jpg" alt="">
+                        <img src="https://i0.wp.com/quotetheanime.com/wp-content/uploads/2021/07/Kargalgan.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <div id="alphabet">
+                <h5>Skills</h5>
+                <h6>Strength</h6>
+                <h6>Agility</h6>
+                <h6>Stamina</h6>
+                <h6>Intelligence</h6>
+                <h6>Sense</h6>
+            </div>
+        </section>
+
+        <!-- God Fight Section -->
+        <section id="god-fight">
+            <div id="page2">
+                <div id="page2-title">
+                    <h2>THE GOD STATUE INCIDENT</h2>
+                    <p>One of the most brutal turning points in Jin-Woo's journey, where fear, sacrifice, and instinct decided who survived the temple trial.</p>
+                </div>
+                <div id="page2-part1">
+                    <img src="https://images.wallpapersden.com/image/download/statue-of-god-hd-solo-leveling-digital_bmdqZW6UmZqaraWkpJRnaW1lrWZubmc.jpg" alt="Sung Jin-Woo in battle">
+                    <div class="page2-copy">
+                        <h5>Double Dungeon</h5>
+                        <p>The hidden gate became a death arena. Jin-Woo witnessed the gap between hunters and true monsters for the first time.</p>
+                        <div class="page2-tags">
+                            <span>Fear Test</span>
+                            <span>Survival</span>
+                            <span>Awakening</span>
+                        </div>
+                    </div>
+                </div>
+                <div id="page2-part2">
+                    <img src="https://images.wallpapersden.com/image/download/sung-jin-woo-digital-solo-leveling_bmdnam6UmZqaraWkpJRmbmdsrWZlbWU.jpg" alt="Statue of God in temple">
+                    <div id="solo">
+                        <h5>Commandments of Death</h5>
+                        <p>With every rule broken, the <b>Statue of God</b> erased hunters without hesitation. This moment forged Jin-Woo's resolve to never stay weak again.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shadows Section -->
+        <section id="shadows">
+            <div id="page3">
+                <h1>SHADOW's Of Sung Jin woo</h1>
+                <div class="elem">
+                    <h4>01</h4>
+                    <img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2021/12/solo-leveling-grand-marshal-bellion.jpg?q=50&fit=contain&w=750&h=415&dpr=1.5" alt="Bellion">
+                    <div class="elem-part2">
+                        <h1>Bellion</h1>
+                        <h5>the Strongest Shadow in Jinwoo's Army</h5>
+                    </div>
+                </div>
+                <div class="elem">
+                    <h4>02</h4>
+                    <img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2021/12/solo-leveling-beru.jpg?q=50&fit=crop&w=750&dpr=1.5" alt="Beru">
+                    <div class="elem-part2">
+                        <h1>Beru</h1>
+                        <h5>Sung Jinwoo's Right-hand Man</h5>
+                    </div>
+                </div>
+                <div class="elem">
+                    <h4>03</h4>
+                    <img src="https://w0.peakpx.com/wallpaper/356/538/HD-wallpaper-igris-sololeveling-shadow-webtoon-solo-chahaein-sung-jin-woo.jpg" alt="Igris">
+                    <div class="elem-part2">
+                        <h1>Igris</h1>
+                        <h5>Shadow Monarch's Army Commander</h5>
+                    </div>
+                </div>
+                <div class="elem">
+                    <h4>04</h4>
+                    <img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2022/01/solo-leveling-kamish.jpg?q=50&fit=crop&w=750&dpr=1.5" alt="Kamish">
+                    <div class="elem-part2">
+                        <h1>Kamish</h1>
+                        <h5>Humanity's Greatest Calamity</h5>
+                    </div>
+                </div>
+                <div class="elem">
+                    <h4>05</h4>
+                    <img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2022/01/solo-leveling-greed.jpg?q=50&fit=crop&w=750&dpr=1.5" alt="Greed">
+                    <div class="elem-part2">
+                        <h1>Greed</h1>
+                        <h5>Shadow Monarch's Army General</h5>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline">
+            <h1>JIN-WOO EVOLUTION PATH</h1>
+            <div class="timeline-grid">
+                <div class="timeline-card">
+                    <h4>Stage 01</h4>
+                    <h3>E-Rank Hunter</h3>
+                    <p>Known as the world's weakest hunter, he survived through endurance and responsibility.</p>
+                </div>
+                <div class="timeline-card">
+                    <h4>Stage 02</h4>
+                    <h3>Player System</h3>
+                    <p>After the temple massacre, he awakened as a unique Player and began leveling alone.</p>
+                </div>
+                <div class="timeline-card">
+                    <h4>Stage 03</h4>
+                    <h3>Shadow Monarch</h3>
+                    <p>He inherited Ashborn's power and became the commander of an unstoppable shadow army.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quest Stages -->
+        <section id="quest-stages">
+            <div id="quest">
+                <h2>Quest Stages</h2>
+                <div class="quest-grid">
+                    <div class="quest-card">
+                        <h3>Easy</h3>
+                        <ul>
+                            <li>Low-rank dungeon runs with basic enemy waves.</li>
+                            <li>Fast clear rewards and beginner-friendly objectives.</li>
+                            <li>Great for training combos and movement timing.</li>
+                        </ul>
+                    </div>
+                    <div class="quest-card">
+                        <h3>Medium</h3>
+                        <ul>
+                            <li>Mixed enemy types with mini-boss encounters.</li>
+                            <li>Timed mission tasks that require better planning.</li>
+                            <li>Higher XP, gear drops, and rank-point bonuses.</li>
+                        </ul>
+                    </div>
+                    <div class="quest-card">
+                        <h3>Hard</h3>
+                        <ul>
+                            <li>Multi-phase bosses and punishing attack patterns.</li>
+                            <li>Limited recovery windows with high failure risk.</li>
+                            <li>Rare loot, title unlocks, and elite progression.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tracker System -->
+        <section id="tracker">
+            <!-- About -->
+            <div id="about" class="panel-section">
+                <h2>About Us</h2>
+                <p>We build a Solo Leveling inspired tracker where your daily to-do actions decide your status, rewards, points, and rank progression.</p>
+            </div>
+
+            <!-- Character List -->
+            <div id="character-list" class="panel-section">
+                <h2>Character List</h2>
+                <ul>
+                    <li>Sung Jin-Woo - Shadow Monarch</li>
+                    <li>Cha Hae-In - S-Rank Hunter</li>
+                    <li>Bellion - Grand Marshal</li>
+                    <li>Beru - Ant King Shadow</li>
+                    <li>Igris - Loyal Commander</li>
+                    <li>Kamish - Legendary Dragon</li>
+                </ul>
+            </div>
+
+            <!-- To-Do Grid -->
+            <div id="todo" class="panel-section">
+                <h2>To-Do Listed</h2>
+                <p>Complete tasks to raise status, unlock rewards, gain coins, and improve title.</p>
+                <div id="todo-grid" class="todo-grid"></div>
+            </div>
+            <div id="add-task-panel" class="panel-section">
+                <h2>Add Custom Task</h2>
+                <div class="add-task-form">
+                    <select id="task-period">
+                        <option value="day">Day</option>
+                        <option value="week">Week</option>
+                        <option value="month">Month</option>
+                    </select>
+                    <input type="text" id="new-task-input" placeholder="Enter new task...">
+                    <button id="add-task-btn" class="action-btn">Add Task</button>
+                </div>
+            </div>
+
+            <!-- Status Cards -->
+            <div id="status" class="panel-section">
+                <h2>Status</h2>
+                <div class="status-grid">
+                    <div class="status-card">
+                        <h3>Day</h3>
+                        <div id="status-day" class="status-value">0%</div>
+                    </div>
+                    <div class="status-card">
+                        <h3>Week</h3>
+                        <div id="status-week" class="status-value">0%</div>
+                    </div>
+                    <div class="status-card">
+                        <h3>Month</h3>
+                        <div id="status-month" class="status-value">0%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Inventory -->
+            <div id="inventory" class="panel-section">
+                <h2>Inventory</h2>
+                <p>Move your mouse on the card for a 3D effect.</p>
+                <div id="inventory-card">
+                    <div>
+                        <h3>Shadow Inventory</h3>
+                        <p id="inventory-details">No active boost yet. Complete tasks to activate progression boosts.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Points System -->
+            <div id="points" class="panel-section">
+                <h2>Points</h2>
+                <p>Coins can be used for additional slots.</p>
+                <div class="points-row">
+                    <div class="pill">Coins: <span id="coins-count">0</span></div>
+                    <div class="pill">Slots: <span id="slot-count">0</span></div>
+                    <button id="buy-slot-btn" class="action-btn">Buy Slot (50 coins)</button>
+                </div>
+            </div>
+
+            <!-- Level Up -->
+            <div id="levelup" class="panel-section">
+                <h2>Level Up</h2>
+                <div id="levelup-title">Rise and grind. Arise stronger every task.</div>
+            </div>
+
+            <!-- Rewards -->
+            <div id="rewards" class="panel-section">
+                <h2>Rewards</h2>
+                <div class="reward-grid">
+                    <div class="reward-card">
+                        <h3>Day</h3>
+                        <p id="reward-day">Locked</p>
+                    </div>
+                    <div class="reward-card">
+                        <h3>Week</h3>
+                        <p id="reward-week">Locked</p>
+                    </div>
+                    <div class="reward-card">
+                        <h3>Month</h3>
+                        <p id="reward-month">Locked</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Title Rank -->
+            <div id="title-rank" class="panel-section">
+                <h2>Title</h2>
+                <p>Rank: <strong id="rank-title">Novice Hunter</strong></p>
+            </div>
+
+            <!-- AI Assistant -->
+            <div id="ai-tool" class="panel-section">
+                <h2>AI Assistant</h2>
+                <p>Get personalized action plans based on your activities.</p>
+                <textarea id="ai-input" placeholder="Example: I studied for 1 hour and skipped workout."></textarea>
+                <div class="points-row">
+                    <button id="ai-generate-btn" class="action-btn">Generate Plan</button>
+                </div>
+                <div id="ai-response">Enter your daily activity and click Generate Plan.</div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer">
+            <h5>© 2026 SANTA - Solo Leveling Fan Project | Made by Saro</h5>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
